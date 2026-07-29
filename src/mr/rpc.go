@@ -11,13 +11,27 @@ package mr
 // and reply for an RPC.
 //
 
-type ExampleArgs struct {
-	X int
+type WorkerInfo struct {
+	Sockname string
+	IsMapTask bool
+	Status bool
+	TaskID int
 }
 
-type ExampleReply struct {
-	Y int
+type Task struct {
+	TaskID int
+	File string  // used for map task
+	TaskType string // "map" or "reduce" task
+	NumOfMap int
+	NumOfReduce int
 }
 
+type Args struct {
+
+}
+
+type Response struct {
+
+}
 // Add your RPC definitions here.
 
